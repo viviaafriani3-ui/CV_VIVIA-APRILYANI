@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f4f4f4;
+}
+
+/* CONTAINER */
+.container {
+  display: flex;
+  max-width: 800px;
+  margin: 20px auto;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* KIRI */
+.left {
+  width: 35%;
+  background: #e8c6c6;
+  padding: 20px;
+  text-align: center;
+}
+
+.left img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.box {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.box h2 {
+  background: #f1dcdc;
+  padding: 8px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* LIST */
+.box ul {
+  padding-left: 20px;
+}
+
+/* KANAN */
+.right {
+  width: 65%;
+  padding: 20px;
+}
+
+/* NAMA */
+.right h1 {
+  color: #e58e8e;
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+/* SECTION */
+.section {
+  margin-top: 20px;
+}
+
+.section h2 {
+  background: #f1dcdc;
+  padding: 8px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* TEXT */
+p,
+li {
+  font-size: 14px;
+  line-height: 1.6;
+}
